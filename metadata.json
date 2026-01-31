@@ -1,0 +1,6 @@
+
+{
+  "name": "Resource X - Sustainable E-commerce & AI",
+  "description": "A green e-commerce platform featuring a sustainable product marketplace, a seller portal for eco-stalls, and a Gemini-powered 'Waste-to-Product' AI assistant that transforms waste materials into profitable business ideas.",
+  "requestFramePermissions": ["camera", "geolocation"]
+}
